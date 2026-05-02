@@ -1,0 +1,485 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+body {
+  margin: 0px;
+  padding: 0px;
+  background: linear-gradient(90deg, #82b1ff, #42dddf);
+}
+.Paulin {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 3px solid #fffffd;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  color: #ffffff;
+  background-color: #4f87e18f;
+  border: 1px solid transparent;
+  font-weight: 800;
+  font-size: 1.5em;
+  border-radius: 0px 0px 20px 20px;
+  z-index: 100px;
+  position: fixed;
+  width: 100%;
+  top: 0px;
+  
+}
+.soleil {
+  height: 18em;
+  width: 18em;
+  margin: 60px 100px 0px 0px;
+}
+.Today {
+  display: flex;
+  justify-content: space-between;
+}
+h1 {
+  font-size: 10em;
+  color: #ffffff;
+}
+
+sup {
+  font-size: 0.3em;
+  font-weight: 200;
+}
+.Ensoleillé {
+  color: #ffffff;
+  margin: 60px 0px 0px 100px;
+}
+.de {
+  font-size: 2em;
+}
+.salut {
+  height: 30px;
+  width: 30px;
+}
+.humide {
+  display: flex;
+  justify-content: space-between;
+  margin: 60px 100px 0px 100px;
+}
+.meme {
+  background-color: #c5cdda8c;
+  height: 100px;
+  width: 200px;
+  border-radius: 30px;
+  padding: 10px;
+  text-align: center;
+  color: #d1dff6e6;
+}
+span {
+  font-weight: 800;
+  color: #ffffff;
+  font-size: 1.2em;
+}
+h2 {
+  color: #ffffff;
+  margin: 50px 0px 0px 100px;
+}
+.soleil1 {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  background-color: #c5cdda8c;
+  padding: 5px;
+}
+.Prévision {
+  display: flex;
+  justify-content: space-between;
+  margin: 60px 100px 0px 100px;
+}
+.Lundi {
+  background-color: #c5cdda8c;
+  height: 150px;
+  text-align: center;
+  width: 30%;
+  padding: 20px;
+  border-radius: 30px;
+}
+.P {
+  margin: 10px;
+  color: #ffffff;
+}
+.Qualite {
+  background-color: #c5cdda8c;
+  border-radius: 30px;
+  margin: 50px 100px 100px 100px;
+  padding: 15px;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+}
+.Qualite1 {
+  display: flex;
+}
+button {
+  padding: 20px;
+  color: rgb(39, 39, 209);
+  border-radius: 50px;
+  font-weight: 700;
+  align-items: center;
+  display: flex;
+  width: 150px;
+  justify-content: center;
+  border: transparent;
+}
+.air {
+  padding-left: 20px;
+  color: #ddeaff8c;
+}
+.air1 {
+  color: #ffffff;
+  font-weight: 600;
+}
+.today{
+  height: 50px;
+  width: 80px;
+  border-radius: 45%;
+  background-color: #1314168c;
+  text-align: center;
+}
+.solei2{
+  height: 30px;
+  width: 30px;
+}
+#today{
+    font-size: 0.7em;
+    color: #ffffff;
+    font-weight: 800;
+}
+.fore{
+    height: 30px;
+    width: 30px;
+}
+.cast{
+    font-size: 0.5em;
+    color: #ffffff;
+    font-weight: 800;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: #5f5f5df1;
+    bottom: 0;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    height: 10%;
+    border-radius: 40px 40px 0px 0px;
+    align-items: center;
+    padding: 25px 100px 25px 100px;
+}
+.FORE{
+    opacity: 0;
+    transition: opacity 0 , 7s ease;
+    margin: 10px;
+    align-items: center;
+    justify-content: center;
+}
+.FORE:hover{
+    cursor: pointer;
+    opacity: 1;
+}
+.lucide-menu:hover{
+    cursor: pointer;
+    background-color: #fffffd28;
+    border-radius: 50%;
+}
+/* ===== RESPONSIVE DESIGN ===== */
+/* Tablettes (max-width: 1024px) */
+@media (max-width: 1024px) {
+  h1 {
+    font-size: 7em;
+  }
+  
+  .soleil {
+    height: 12em;
+    width: 12em;
+    margin: 60px 50px 0px 0px;
+  }
+  
+  .Ensoleillé {
+    margin: 60px 0px 0px 50px;
+  }
+  
+  .humide {
+    margin: 60px 50px 0px 50px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  
+  .meme {
+    width: calc(50% - 15px);
+    flex: 1 1 auto;
+  }
+  
+  .Prévision {
+    margin: 60px 50px 0px 50px;
+    gap: 15px;
+  }
+  
+  .Qualite {
+    margin: 50px 50px 100px 50px;
+  }
+  
+  footer {
+    padding: 25px 50px 25px 50px;
+  }
+}
+
+/* Mobiles (max-width: 768px) */
+@media (max-width: 768px) {
+  header {
+    font-size: 1.2em;
+  }
+  
+  .Today {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  h1 {
+    font-size: 5em;
+  }
+  
+  .soleil {
+    height: 10em;
+    width: 10em;
+    margin: 20px 0px 0px 0px;
+  }
+  
+  .Ensoleillé {
+    margin: 20px 0px 0px 0px;
+  }
+  
+  .de {
+    font-size: 1.5em;
+  }
+  
+  .humide {
+    margin: 40px 20px 0px 20px;
+    gap: 12px;
+  }
+  
+  .meme {
+    width: calc(50% - 12px);
+    height: auto;
+    min-height: 100px;
+    padding: 10px;
+  }
+  
+  .meme p {
+    font-size: 0.9em;
+  }
+  
+  h2 {
+    margin: 40px 0px 0px 20px;
+    font-size: 1.5em;
+  }
+  
+  .Prévision {
+    margin: 30px 20px 0px 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .Lundi {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+  }
+  
+  .Lundi .P {
+    margin: 0;
+  }
+  
+  .soleil1 {
+    margin: 0 15px;
+  }
+  
+  .Qualite {
+    margin: 40px 20px 100px 20px;
+    flex-direction: column;
+    height: auto;
+    gap: 15px;
+    align-items: flex-start;
+  }
+  
+  .Qualite1 {
+    width: 100%;
+  }
+  
+  .air {
+    padding-left: 15px;
+    font-size: 0.9em;
+  }
+  
+  button {
+    width: 100%;
+    padding: 12px;
+  }
+  
+  footer {
+    padding: 15px 20px;
+    height: auto;
+    justify-content: space-around;
+  }
+  
+  .today {
+    width: auto;
+    padding: 8px 15px;
+  }
+  
+  .fore {
+    height: 25px;
+    width: 25px;
+  }
+  
+  .cast {
+    font-size: 0.45em;
+  }
+}
+
+/* Très petits mobiles (max-width: 480px) */
+@media (max-width: 480px) {
+  header {
+    font-size: 1em;
+  }
+  
+  .Paulin {
+    height: 32px;
+    width: 32px;
+  }
+  
+  h1 {
+    font-size: 3.5em;
+  }
+  
+  .soleil {
+    height: 7em;
+    width: 7em;
+  }
+  
+  .de {
+    font-size: 1.2em;
+  }
+  
+  .humide {
+    margin: 30px 15px 0px 15px;
+    gap: 10px;
+  }
+  
+  .meme {
+    width: calc(50% - 10px);
+    min-height: 90px;
+  }
+  
+  .meme p {
+    font-size: 0.8em;
+  }
+  
+  span {
+    font-size: 1em;
+  }
+  
+  h2 {
+    margin: 30px 0px 0px 15px;
+    font-size: 1.3em;
+  }
+  
+  .Prévision {
+    margin: 25px 15px 0px 15px;
+  }
+  
+  .Lundi {
+    padding: 12px 15px;
+  }
+  
+  .Lundi .P {
+    font-size: 0.9em;
+  }
+  
+  .soleil1 {
+    height: 32px;
+    width: 32px;
+  }
+  
+  .Qualite {
+    margin: 30px 15px 100px 15px;
+  }
+  
+  .air {
+    font-size: 0.8em;
+  }
+  
+  .air1 {
+    font-size: 0.9em;
+  }
+  
+  footer {
+    padding: 12px 10px;
+  }
+  
+  .today {
+    padding: 5px 10px;
+  }
+  
+  #today {
+    font-size: 0.55em;
+  }
+  
+  .fore {
+    height: 20px;
+    width: 20px;
+  }
+  
+  .cast {
+    font-size: 0.4em;
+  }
+  
+  .FORE {
+    margin: 5px;
+  }
+}
+
+/* Ajustement pour le header fixed sur mobile */
+@media (max-width: 768px) {
+  body {
+    padding-top: 0px;
+  }
+  
+  main {
+    margin-top: 60px;
+  }
+  
+  .Paulin {
+    height: 35px;
+    width: 35px;
+  }
+}
+
+/* Correction du z-index qui avait une valeur invalide */
+header {
+  z-index: 100;
+}
+
+/* Petite correction pour le hover du footer sur mobile */
+@media (max-width: 768px) {
+  .FORE {
+    opacity: 1;
+  }
+}
+
+
+
+
